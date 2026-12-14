@@ -1,0 +1,38 @@
+{
+  "producer": "excat-replica-adapter",
+  "source": {
+    "tool": "stardust",
+    "version": "0.46.7",
+    "flow": "replica",
+    "mode": "rollout"
+  },
+  "originUrl": "https://www.wknd-trendsetters.site",
+  "previewBase": "https://main--5daa99d3--aemcoder.aem.live/",
+  "convertedAt": "2026-12-01T11:38:47.169Z",
+  "counts": {
+    "pages": 1,
+    "templates": 1,
+    "blockVariants": 7
+  },
+  "templateNames": {
+    "index": {
+      "name": "homepage",
+      "description": "Landing home page: hero, featured story, gallery, testimonials, latest articles, FAQ and closing CTA."
+    }
+  },
+  "screenshots": {
+    "capturedAt": "2026-12-01T11:38:58.440Z",
+    "pages": [
+      {
+        "slug": "www_wknd-trendsetters_site--1b9ba84f",
+        "captured": 7,
+        "total": 7,
+        "url": "https://aem-20261201--aem-test-3--angulito.aem.page/"
+      }
+    ],
+    "variants": {
+      "total": 7,
+      "cropped": 7
+    }
+  }
+}

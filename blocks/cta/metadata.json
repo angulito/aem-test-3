@@ -1,0 +1,11 @@
+{
+  "variantName": "cta",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Closing card with a full-bleed background photo under a bottom shade; heading, lede and CTA anchored bottom-left.",
+  "contentPattern": "One row classified by content: a background image, an h2, lede paragraph(s), CTA link paragraph(s) (strong = primary).",
+  "usage": "End-of-page call to action over a photo, typically in an inverse section.",
+  "reuseGuidance": "Reuse for any closing promo banner with image, heading and button.",
+  "options": [],
+  "memberVariantIds": []
+}

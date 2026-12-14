@@ -1,0 +1,11 @@
+{
+  "variantName": "gallery",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Centred intro heading and sub-line over a square image grid.",
+  "contentPattern": "Any rows/cells: heading and text paragraphs form the intro; every image becomes one grid cell.",
+  "usage": "Image galleries with an optional heading and short description.",
+  "reuseGuidance": "Reuse for any image grid; the number of cells follows the number of authored images.",
+  "options": [],
+  "memberVariantIds": []
+}

@@ -1,0 +1,11 @@
+{
+  "variantName": "feature",
+  "baseBlock": "columns",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Featured story: image beside a breadcrumb trail, story title and author/date byline.",
+  "contentPattern": "One row; cells classified by content: an image, a ul of breadcrumb links, an h2 title, byline paragraphs (author, then date/read time).",
+  "usage": "Highlight a single featured article with image, category trail and byline.",
+  "reuseGuidance": "Reuse for featured-article teasers; breadcrumb separators are added by CSS.",
+  "options": [],
+  "memberVariantIds": []
+}

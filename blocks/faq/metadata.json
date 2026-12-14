@@ -1,0 +1,11 @@
+{
+  "variantName": "faq",
+  "baseBlock": "accordion",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Intro heading and lede beside an accordion list of expandable questions with plus icons.",
+  "contentPattern": "Intro row (one cell): h2 + lede. One row per question with two cells: question | answer.",
+  "usage": "Frequently asked questions with expandable answers.",
+  "reuseGuidance": "Reuse for any question/answer list; single-cell rows become the intro.",
+  "options": [],
+  "memberVariantIds": []
+}
