@@ -1,0 +1,11 @@
+{
+  "variantName": "hero",
+  "baseBlock": "hero",
+  "canonicalModel": "standalone",
+  "visualCharacteristics": "Two-column lead band: large headline, lede and CTA buttons on one side, a 2-up image mosaic on the other.",
+  "contentPattern": "One row; cells classified by content: an h1 headline, lede paragraph(s), CTA links (strong = primary, em = secondary), and one or more images.",
+  "usage": "Page-opening hero with headline, intro text, call-to-action buttons and supporting imagery.",
+  "reuseGuidance": "Reuse for any page lead with a headline, text, CTAs and images; cell order does not matter.",
+  "options": [],
+  "memberVariantIds": []
+}

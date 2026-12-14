@@ -1,0 +1,11 @@
+{
+  "variantName": "articles",
+  "baseBlock": "cards",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Centred intro over a grid of linked article cards, each with image, tag pill, date and title.",
+  "contentPattern": "Intro row: h2 + sub-line paragraph. One row per card: image | tag paragraph, date paragraph, h3 with title link (the whole card becomes the link).",
+  "usage": "Lists of latest articles or stories linking to detail pages.",
+  "reuseGuidance": "Reuse for any article/blog teaser grid; each card is segmented by its h3 title.",
+  "options": [],
+  "memberVariantIds": []
+}

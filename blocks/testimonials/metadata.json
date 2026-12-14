@@ -1,0 +1,11 @@
+{
+  "variantName": "testimonials",
+  "baseBlock": "tabs",
+  "canonicalModel": "collection",
+  "visualCharacteristics": "Tabbed testimonials: active panel shows a photo, name, role and quote; tab list shows avatar, name and role.",
+  "contentPattern": "One row per testimonial: first image = panel photo, second image = tab avatar, <strong>Name</strong> paragraph, role paragraph, quote paragraph(s).",
+  "usage": "Customer or community testimonials presented as keyboard-accessible tabs.",
+  "reuseGuidance": "Reuse for any set of people quotes; one row per person.",
+  "options": [],
+  "memberVariantIds": []
+}
