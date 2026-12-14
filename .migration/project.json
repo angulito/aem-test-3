@@ -1,0 +1,9 @@
+{
+  "sites": {
+    "aem-test-3": {
+      "previewOrg": "angulito",
+      "previewSite": "aem-test-3",
+      "contentHostUrl": "https://api.aem.live/angulito/sites/aem-test-3/source/"
+    }
+  }
+}
